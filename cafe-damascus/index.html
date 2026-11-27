@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="description" content="نجمع بين عراقة المكان وفن تحضير القهوة المختصة. تجربة استثنائية تأخذك في رحلة من النكهات المختارة بعناية." />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقهى دمشق المختص | تجربة القهوة الفاخرة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#0a0a0a] text-[#f5f5f5] font-['Tajawal'] antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 bg-transparent" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter text-gold flex items-center gap-2">
+                <i data-lucide="coffee" class="w-8 h-8"></i>
+                <span>دمشق المختص</span>
+            </div>
+            <div class="hidden md:flex gap-8 items-center text-sm font-medium">
+                <a href="#hero" class="hover:text-gold transition-colors">الرئيسية</a>
+                <a href="#menu" class="hover:text-gold transition-colors">القائمة</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">المعرض</a>
+                <a href="#booking" class="bg-gold text-black px-6 py-2 rounded-sm hover:bg-white transition-all duration-300">حجز طاولة</a>
+            </div>
+            <button class="md:hidden text-gold" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&q=80" alt="Coffee background" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-[#0a0a0a]"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-6 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                جوهر القهوة في <span class="text-gold">قلب دمشق</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl mx-auto">
+                نجمع بين عراقة المكان وفن تحضير القهوة المختصة. تجربة استثنائية تأخذك في رحلة من النكهات المختارة بعناية.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#menu" class="bg-gold text-black px-10 py-4 font-bold rounded-sm hover:scale-105 transition-transform">اكتشف القائمة</a>
+                <a href="#booking" class="border border-gold text-gold px-10 py-4 font-bold rounded-sm hover:bg-gold hover:text-black transition-all">احجز مكانك الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 px-6 md:px-12 bg-[#0d0d0d]">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-gold text-sm uppercase tracking-widest mb-2">قائمة التذوق</h2>
+                <h3 class="text-4xl font-bold">مختاراتنا المميزة</h3>
+                <div class="w-20 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Coffee Category -->
+                <div>
+                    <h4 class="text-2xl font-bold mb-8 flex items-center gap-3">
+                        <i data-lucide="zap" class="text-gold"></i>
+                        القهوة المقطرة والاسبريسو
+                    </h4>
+                    <div class="space-y-8" id="coffee-list">
+                        <!-- Items will be injected by JS or hardcoded -->
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">V60 كولومبي</span>
+                                <span class="text-gold font-bold">18,500 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">إيحاءات الكراميل والشوكولاتة، حمضية متزنة</p>
+                        </div>
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">فلات وايت</span>
+                                <span class="text-gold font-bold">14,000 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">طبقة حريرية من الحليب مع دبل شوت اسبريسو</p>
+                        </div>
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">كورتادو</span>
+                                <span class="text-gold font-bold">12,500 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">توازن مثالي بين قوة الاسبريسو ونعومة الحليب</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Signature Category -->
+                <div>
+                    <h4 class="text-2xl font-bold mb-8 flex items-center gap-3">
+                        <i data-lucide="star" class="text-gold"></i>
+                        مشروبات التوقيع (Signature)
+                    </h4>
+                    <div class="space-y-8">
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">لاتيه الياسمين الدمشقي</span>
+                                <span class="text-gold font-bold">22,000 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">مزيج فريد من الاسبريسو مع نكهة الياسمين الطبيعية</p>
+                        </div>
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">سبانش لاتيه بارد</span>
+                                <span class="text-gold font-bold">19,500 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">حليب مكثف محلى مع قهوتنا المختصة والثلج</p>
+                        </div>
+                        <div class="menu-item group cursor-pointer">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <span class="text-xl font-medium group-hover:text-gold transition-colors">كاسكارا دمشق</span>
+                                <span class="text-gold font-bold">16,000 ل.س</span>
+                            </div>
+                            <p class="text-gray-500 text-sm italic">منقوع قشر القهوة مع أعشاب عطرية محلية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-gold text-sm uppercase tracking-widest mb-2">الأجواء</h2>
+                <h3 class="text-4xl font-bold">معرض الصور</h3>
+                <div class="w-20 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80" alt="Gallery 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&q=80" alt="Gallery 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80" alt="Gallery 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=600&q=80" alt="Gallery 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-24 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gold blur-[120px] rounded-full"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-gold blur-[120px] rounded-full"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto relative z-10 bg-[#121212] p-8 md:p-12 border border-gold/20 shadow-2xl">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold mb-4 text-gold">احجز طاولتك</h3>
+                <p class="text-gray-400">نضمن لك مكاناً هادئاً لتجربة قهوة لا تُنسى</p>
+            </div>
+
+            <form id="reservation-form" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">الاسم الكامل</label>
+                        <input type="text" id="name" required class="w-full bg-[#1a1a1a] border border-gray-800 p-3 rounded focus:border-gold outline-none transition-colors" placeholder="أدخل اسمك">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">رقم الهاتف</label>
+                        <input type="tel" id="phone" required class="w-full bg-[#1a1a1a] border border-gray-800 p-3 rounded focus:border-gold outline-none transition-colors text-left" dir="ltr" placeholder="09XX XXX XXX">
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">التاريخ</label>
+                        <input type="date" id="date" required class="w-full bg-[#1a1a1a] border border-gray-800 p-3 rounded focus:border-gold outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">الوقت</label>
+                        <input type="time" id="time" required class="w-full bg-[#1a1a1a] border border-gray-800 p-3 rounded focus:border-gold outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">عدد الأشخاص</label>
+                        <select id="guests" class="w-full bg-[#1a1a1a] border border-gray-800 p-3 rounded focus:border-gold outline-none transition-colors">
+                            <option value="1">شخص واحد</option>
+                            <option value="2" selected>شخصين</option>
+                            <option value="3">3 أشخاص</option>
+                            <option value="4">4 أشخاص</option>
+                            <option value="5+">أكثر من 4</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-gold text-black font-bold py-4 rounded hover:bg-white transition-all duration-300 uppercase tracking-widest">تأكيد الحجز</button>
+            </form>
+            <div id="form-success" class="hidden mt-6 p-4 bg-green-900/30 border border-green-500 text-green-400 text-center rounded">
+                تم استلام طلب حجزك بنجاح. سنتصل بك قريباً للتأكيد.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-right">
+                <div class="text-2xl font-bold text-gold mb-2 flex items-center gap-2 justify-center md:justify-start">
+                    <i data-lucide="coffee"></i>
+                    دمشق المختص
+                </div>
+                <p class="text-gray-500 text-sm max-w-xs">حي الشعلان، دمشق، سوريا. متاحون يومياً من 8 صباحاً حتى 12 ليلاً.</p>
+            </div>
+            
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-lucide="facebook"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+
+            <div class="text-gray-500 text-xs">
+                &copy; 2024 جميع الحقوق محفوظة لمقهى دمشق المختص.
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
